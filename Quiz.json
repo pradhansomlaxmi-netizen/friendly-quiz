@@ -1,0 +1,20 @@
+[
+  {
+    "subject": "Physics",
+    "question": "What is the SI unit of force?",
+    "options": ["A. Joule", "B. Newton", "C. Watt", "D. Pascal"],
+    "answer": "B"
+  },
+  {
+    "subject": "Chemistry",
+    "question": "What is the chemical symbol for Sodium?",
+    "options": ["A. So", "B. S", "C. Na", "D. N"],
+    "answer": "C"
+  },
+  {
+    "subject": "Maths",
+    "question": "What is the value of (a + b)^2?",
+    "options": ["A. a^2 + b^2", "B. a^2 - 2ab + b^2", "C. a^2 + 2ab + b^2", "D. 2a + 2b"],
+    "answer": "C"
+  }
+]
